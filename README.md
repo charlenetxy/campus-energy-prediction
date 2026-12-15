@@ -1,4 +1,4 @@
-# Predicting campus energy consumption
+# Predicting Campus Energy Consumption
 
 A machine learning pipeline developed during a datathon to predict a campus facility's energy use from historical usage, environmental conditions and building information. While entered as part of a team, this repository represents my independent modelling pipeline.
 
