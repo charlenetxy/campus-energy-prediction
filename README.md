@@ -43,4 +43,4 @@ Linear regression achieved the strongest validation performance, with the two tr
 * Future work could also include lag and rolling-window features, systematic hyperparameter tuning, regularised linear models (Ridge/Lasso) and tuned boosting frameworks (LightGBM/XGBoost).
 
 ## Files
-* [campus_energy_consumption.ipynb](campus_energy_consumption.ipynb)
+* [Code (notebook)](campus_energy_consumption.ipynb)
