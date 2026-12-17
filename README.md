@@ -20,6 +20,10 @@ Provided by the datathon. The training set consists of 8,000 observations spanni
 * Usage against temperature, occupancy and previous usage
 * Correlation of all numerical variables with energy usage
 
+![Average energy usage by hour, weekdays vs weekends](images/By_Hour.png)
+
+*[Weekday usage rises through the morning and peaks in the early afternoon, while weekend usage stays flat and much lower at its peak.]*
+
 ### 3. Validation Strategy & Modelling
 * Used a strict chronological split, with **January–October** for training and **November–December** for validation to simulate real-world forecasting and prevent future data leakage.
 * Compared linear regression, decision tree, random forest and gradient boosting against a mean-prediction baseline.
