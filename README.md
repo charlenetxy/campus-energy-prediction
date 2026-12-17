@@ -4,7 +4,7 @@ A machine learning pipeline developed during a datathon to predict a campus faci
 
 Tools: Python (pandas, NumPy, scikit-learn, Matplotlib).
 
-## Data
+## Dataset
 Provided by the datathon. The training set consists of 8,000 observations spanning one year across 8 building types, with energy consumption values ranging from 0 to 140.
 
 ## Methodology
